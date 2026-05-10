@@ -1,0 +1,22 @@
+# 生成レポート（Notion に保存されるためローカルのみ）
+report/
+log/
+
+# 環境変数・秘密情報
+.env
+.env.local
+*.secret
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+
+# 依存パッケージ
+node_modules/
+
+# ログ
+*.log
